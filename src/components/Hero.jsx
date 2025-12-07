@@ -18,7 +18,7 @@ export default function Hero() {
         </div>
         <div className="hero-image">
           <div className="profile-frame">
-            <img src="/profile.png" alt="Mohsiu Hossain" />
+            <img src="public/profile.png" alt="Mohsiu Hossain" />
           </div>
         </div>
       </div>
